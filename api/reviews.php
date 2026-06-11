@@ -1,0 +1,3 @@
+<?php
+// API de reseñas
+?>

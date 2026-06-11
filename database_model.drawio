@@ -1,0 +1,34 @@
+<mxfile host="app.diagrams.net" modified="2026-06-11T00:00:00.000Z" agent="GitHub Copilot" etag="" version="20.6.6" type="device">
+  <diagram id="database-1" name="xGraphModel">
+    <mxGraphModel dx="1430" dy="857" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="tableUsers" value="&lt;&lt;table&gt;&gt; users&lt;hr&gt;id : INT PK&lt;br&gt;email : VARCHAR&lt;br&gt;name : VARCHAR&lt;br&gt;role : VARCHAR&lt;/&gt;" style="shape=swimlane;rounded=1;whiteSpace=wrap;html=1;fillColor=#f9fafb;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="80" y="80" width="220" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="tableGames" value="&lt;&lt;table&gt;&gt; games&lt;hr&gt;id : INT PK&lt;br&gt;title : VARCHAR&lt;br&gt;description : TEXT&lt;br&gt;genre : VARCHAR&lt;br&gt;platform : VARCHAR&lt;br&gt;image : VARCHAR&lt;br&gt;rating : DECIMAL&lt;/&gt;" style="shape=swimlane;rounded=1;whiteSpace=wrap;html=1;fillColor=#f9fafb;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="360" y="80" width="260" height="180" as="geometry"/>
+        </mxCell>
+        <mxCell id="tableReviews" value="&lt;&lt;table&gt;&gt; reviews&lt;hr&gt;id : INT PK&lt;br&gt;game_id : INT FK&lt;br&gt;user_id : INT FK&lt;br&gt;rating : INT&lt;br&gt;comment : TEXT&lt;/&gt;" style="shape=swimlane;rounded=1;whiteSpace=wrap;html=1;fillColor=#f9fafb;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="80" y="260" width="260" height="160" as="geometry"/>
+        </mxCell>
+        <mxCell id="tableFavorites" value="&lt;&lt;table&gt;&gt; favorites&lt;hr&gt;id : INT PK&lt;br&gt;user_id : INT FK&lt;br&gt;game_id : INT FK&lt;/&gt;" style="shape=swimlane;rounded=1;whiteSpace=wrap;html=1;fillColor=#f9fafb;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="360" y="280" width="240" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;strokeColor=#000000;" edge="1" parent="1" source="tableUsers" target="tableReviews">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;strokeColor=#000000;" edge="1" parent="1" source="tableGames" target="tableReviews">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;strokeColor=#000000;" edge="1" parent="1" source="tableUsers" target="tableFavorites">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;strokeColor=#000000;" edge="1" parent="1" source="tableGames" target="tableFavorites">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

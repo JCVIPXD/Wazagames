@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net" modified="2026-06-11T00:00:00.000Z" agent="GitHub Copilot" etag="" version="20.6.6" type="device">
+  <diagram id="sequence-1" name="xGraphModel">
+    <mxGraphModel dx="1430" dy="857" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="actorUser" value="Usuario" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;align=center;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="80" width="60" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="actorUI" value="UI" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;align=center;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="260" y="80" width="60" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="actorServer" value="Servidor" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;align=center;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="80" width="60" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="actorDB" value="Base de datos" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;align=center;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="80" width="80" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="lifelineUser" value="" style="shape=line;strokeColor=#000000;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="110" y="190" width="0" height="480" as="geometry"/>
+        </mxCell>
+        <mxCell id="lifelineUI" value="" style="shape=line;strokeColor=#000000;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="290" y="190" width="0" height="480" as="geometry"/>
+        </mxCell>
+        <mxCell id="lifelineServer" value="" style="shape=line;strokeColor=#000000;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="470" y="190" width="0" height="480" as="geometry"/>
+        </mxCell>
+        <mxCell id="lifelineDB" value="" style="shape=line;strokeColor=#000000;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="660" y="190" width="0" height="480" as="geometry"/>
+        </mxCell>
+        <mxCell id="msg1" value="Seleccionar juego" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;strokeColor=#000000;" edge="1" parent="1" source="actorUser" target="actorUI">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="msg2" value="Mostrar detalles" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;strokeColor=#000000;" edge="1" parent="1" source="actorUI" target="actorServer">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="msg3" value="Consultar juego" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;strokeColor=#000000;" edge="1" parent="1" source="actorServer" target="actorDB">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="msg4" value="Resultado del juego" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;dashed=1;strokeColor=#000000;" edge="1" parent="1" source="actorDB" target="actorServer">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="msg5" value="Enviar datos al UI" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;dashed=1;strokeColor=#000000;" edge="1" parent="1" source="actorServer" target="actorUI">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="msg6" value="Mostrar en pantalla" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;dashed=1;strokeColor=#000000;" edge="1" parent="1" source="actorUI" target="actorUser">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

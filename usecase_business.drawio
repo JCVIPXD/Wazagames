@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net" modified="2026-06-11T00:00:00.000Z" agent="GitHub Copilot" etag="" version="20.6.6" type="device">
+  <diagram id="usecase-business-1" name="xGraphModel">
+    <mxGraphModel dx="1430" dy="857" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="actor1" value="Cliente" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;align=center;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="120" width="60" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="actor2" value="Marketing" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;align=center;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="280" width="60" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="boundary" value="&lt;b&gt;Negocio WazaGames&lt;/b&gt;" style="rounded=1;glass=0;whiteSpace=wrap;html=1;strokeColor=#1f78b4;fillColor=#f4faff;" vertex="1" parent="1">
+          <mxGeometry x="160" y="60" width="540" height="360" as="geometry"/>
+        </mxCell>
+        <mxCell id="usecase1" value="Comprar juego" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#333333;fillColor=#ffffff;" vertex="1" parent="boundary">
+          <mxGeometry x="220" y="100" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="usecase2" value="Recomendar ofertas" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#333333;fillColor=#ffffff;" vertex="1" parent="boundary">
+          <mxGeometry x="220" y="190" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="usecase3" value="Gestionar promociones" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#333333;fillColor=#ffffff;" vertex="1" parent="boundary">
+          <mxGeometry x="220" y="280" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;rounded=1;strokeColor=#000000;" edge="1" parent="1" source="actor1" target="usecase1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge2" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;rounded=1;strokeColor=#000000;" edge="1" parent="1" source="actor1" target="usecase2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge3" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;rounded=1;strokeColor=#000000;" edge="1" parent="1" source="actor2" target="usecase3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
